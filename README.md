@@ -9,17 +9,6 @@
 
 Unter Windows die EXE starten und den eigenen ImgBB-API-Key in der App eintragen.
 
-<details>
-<summary>Downloadzahlen</summary>
-
-GitHub zählt Downloads je Release-Datei.
-
-~~~sh
-gh api --paginate repos/Leak1337/Screen-Grab/releases --jq '.[] | .tag_name as $tag | .assets[] | [$tag, .name, .download_count] | @tsv'
-~~~
-
-</details>
-
 <p align="center">
   <a href="https://github.com/Leak1337/Screen-Grab">
     <img src="https://img.shields.io/badge/status-active-00F5A0?style=for-the-badge" alt="Status: active">

@@ -147,3 +147,7 @@ API-Keys gehören nicht in den Quellcode und nicht in Commits. Wenn ein Key vers
 ## Lizenz
 
 Für dieses Projekt ist derzeit keine separate Lizenz hinterlegt.
+
+## Namensnennung
+
+Wenn du Code von Leak1337 aus diesem Repository mit Erlaubnis weiterverwendest, nenne bitte [Leak1337](https://github.com/Leak1337) ([Screen-Grab](https://github.com/Leak1337/Screen-Grab)) in deiner Dokumentation.

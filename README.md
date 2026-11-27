@@ -144,10 +144,6 @@ Der Upload-Verlauf wird lokal unter %APPDATA%\ScreenGrab\history.json gespeicher
 
 API-Keys gehören nicht in den Quellcode und nicht in Commits. Wenn ein Key versehentlich veröffentlicht wurde, sollte er bei ImgBB sofort erneuert werden.
 
-## Lizenz
+## Lizenz und Namensnennung
 
-Für dieses Projekt ist derzeit keine separate Lizenz hinterlegt.
-
-## Namensnennung
-
-Wenn du Code von Leak1337 aus diesem Repository mit Erlaubnis weiterverwendest, nenne bitte [Leak1337](https://github.com/Leak1337) ([Screen-Grab](https://github.com/Leak1337/Screen-Grab)) in deiner Dokumentation.
+Der in diesem Repository von Leak1337 geschriebene Code steht unter der [Apache License 2.0](LICENSE). Wenn du den Code oder eine bearbeitete Fassung weitergibst, lege den Lizenztext bei und übernimm den zutreffenden Herkunftshinweis aus [NOTICE](NOTICE) gemäß Abschnitt 4. Für separat lizenziertes Material gelten dessen eigene Bedingungen.

@@ -1,4 +1,4 @@
-customtkinter
-mss
+customtkinter>=5.2
+mss>=10.2
 pyperclip
 requests
